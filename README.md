@@ -10,6 +10,11 @@ A bar-level backtester for Hong Kong and US equities on [Futu OpenAPI](https://o
 [![Python](https://img.shields.io/badge/python-3.11%2B-161b22?style=flat-square)](pyproject.toml)
 [![CI](https://img.shields.io/github/actions/workflow/status/billpwchan/strategy_powerbacktest/ci.yml?style=flat-square&color=161b22&label=CI)](.github/workflows/ci.yml)
 
+> [!NOTE]
+> **Archived in December 2026; the work goes on in [futu_algo](https://github.com/billpwchan/futu_algo).** To see what a formula keeps after Hong Kong costs, `uvx futu-algo verify "<formula>" 00700` needs no OpenD and no account, and its `backtest` command runs a configured strategy on daily or minute bars. Only here: grid search with a walk-forward split, backtests with US costs, and the single-file HTML report. The code still installs, and the license stays MIT.
+>
+> 已於 2026 年 12 月封存，後續開發在 [futu_algo](https://github.com/billpwchan/futu_algo)。參數網格搜尋、美股費用回測和單檔 HTML 報告仍只在這裡。
+
 ![Report overview](docs/images/report-overview.png)
 
 ## How a backtest runs
